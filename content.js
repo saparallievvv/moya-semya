@@ -22,7 +22,7 @@ const SITE = {
 
   /* ---------- ПЕСНЯ ---------- */
   music: {
-    file: "music/song.mp3",   // положи сюда «Моей семье» Santiz
+    file: "music/moei_semie.mp3",   // положи сюда «Моей семье» Santiz
     startAt: 10,              // с какой секунды начинать
     volume: 0.7,              // громкость от 0 до 1
   },
